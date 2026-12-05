@@ -1,0 +1,13 @@
+# Выделить область мышкой и скопировать в буфер (вставляется по Ctrl+V)
+Print
+	maim -s | xclip -selection clipboard -t image/png
+
+# Выделить область мышкой и сохранить в файл
+shift + Print
+	mkdir -p ~/Pictures && maim -s ~/Pictures/$(date +%Y-%m-%d_%H-%M-%S).png
+
+alt + shift + Right
+ ~/.local/bin/wall-switch next
+
+alt + shift + Left
+ ~/.local/bin/wall-switch prev
