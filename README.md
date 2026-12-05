@@ -2,6 +2,8 @@
 
 Minimalist, lightweight rice based on **Void Linux (`runit`)** and **suckless (`dwm` + `st`)** in a muted dusty-rose & parchment palette. Idle RAM usage is **~200–250 MB**.
 
+![Desktop Preview](ss.png)
+
 ## Stack & Utilities
 * **OS:** Void Linux (`glibc`, `runit`)
 * **WM:** `dwm` (4 Roman tags `I II III IV`, thin accent borders, gaps)
