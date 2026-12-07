@@ -33,7 +33,7 @@ Minimalist, lightweight rice based on **Void Linux (`runit`)** and **suckless (`
 
 ## Quick Install
 ```bash
-git clone https://github.com ~/dotfiles
+git clone https://github.com/Lifaryk/dots
 cd ~/dotfiles
 chmod +x install.sh
 ./install.sh
