@@ -26,7 +26,6 @@ Minimalist, lightweight rice based on **Void Linux (`runit`)** and **suckless (`
 | :--- | :--- |
 | `Alt + Shift + Enter` | Open `st` terminal |
 | `Alt + p` | Launch `dmenu` |
-| `Alt + b` | Show connected Bluetooth devices battery (`bt-panel`) |
 | `Alt + Shift + Right / Left` | Switch wallpaper next / previous (`wall-switch`) |
 | `Alt + 1..4` | Switch between tags `I II III IV` |
 | `Alt + Shift + c` | Close active window |
